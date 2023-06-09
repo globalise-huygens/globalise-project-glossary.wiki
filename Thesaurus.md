@@ -9,18 +9,27 @@ The thesaurus is organised in the Simple Knowledge Organization System (SKOS) an
 ## Actor roles (type)
 
 ## Actors (type)
+Actors can play roles in events.
 
 ### Persons (type)
+People.
 
 ### Groups (type)
+Two or more actors, acting or being referred to together.
 
 ### Polities (type)
 
+
 ### Ships (type)
+Vessels.
 
 ## Commodities (type)
 
+
 ## Documents (type)
+A (usually written) record. Examples of document types are e.g. correspondence, financial records, inventories, contracts, legal agreements, ship logs, maps, charts, and reports. Each document has a somewhat clearly marked begin and end and is often written in a somewhat standardized manner.
+
+For internal document elements, see: [TBD]
 
 ## Events (type)
 
@@ -30,12 +39,15 @@ The thesaurus is organised in the Simple Knowledge Organization System (SKOS) an
 Places refer to physical locations or areas that can be inhabited, visited, or used for various purposes. They can range from small-scale spaces to vast territories and can be categorized based on their geography, function, or other shared characteristics.
 
 ### Places by geography
-Places categorized by geography are classified based on their specific location or the physical characteristics of their surroundings. This classification takes into account factors such as continents, countries, regions, cities, towns, villages, and natural features like mountains, rivers, forests, and deserts.
+Places categorized by geography are classified based on their specific location or the physical characteristics of their surroundings. This classification takes into account factors such as continents, countries, regions, cities, towns, villages, and natural features like mountains, rivers, forests, and shores.
 
 ### Places by function
 Places categorized by function are classified based on the purpose they serve or the activities that take place within them. This classification includes places such as residential areas, religious sites, plantations, harbours and fortifications.
 
 ## Relations (type)
+
+## Religions (type)
+
 
 ## Statuses (type)
 
