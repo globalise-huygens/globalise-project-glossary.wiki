@@ -1,1 +1,0 @@
-This glossary is structured as follows: .
