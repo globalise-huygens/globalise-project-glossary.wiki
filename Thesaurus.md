@@ -45,13 +45,13 @@ Places categorized by geography are classified based on their specific location 
 Places categorized by function are classified based on the purpose they serve or the activities that take place within them. This classification includes places such as residential areas, religious sites, plantations, harbours and fortifications.
 
 ## Relations (type)
-
+Relations refer to the connections, associations, or interactions between entities, individuals, or elements. Examples of relations are e.g. family relations and relations between polities. 
 
 ## Religions (type)
-
+Religions encompass organized belief systems, practices, rituals, and values that are followed and shared by a group of people.
 
 ## Statuses (type)
-
+Statuses refer to positions or ranks within a social, professional, or organizational hierarchy that define one's standing or level of authority, influence, or recognition.
 
 ## Temporal units (type)
 Standardized terms for referring to intervals or divisions of time. Also includes non-Gregorian (Western) elements.
