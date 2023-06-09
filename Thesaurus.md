@@ -10,9 +10,15 @@ The thesaurus is organised in the Simple Knowledge Organization System (SKOS) an
 
 ## Actors (type)
 
-### Persons
+### Persons (type)
 
-### Groups
+### Groups (type)
+
+#### Polities (type)
+
+### Objects (type)
+
+#### Ships (type)
 
 ## Commodities (type)
 
