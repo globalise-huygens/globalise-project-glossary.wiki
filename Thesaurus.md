@@ -7,6 +7,7 @@ The thesaurus is organised in the Simple Knowledge Organization System (SKOS) an
 # Definitions
 
 ## Actor roles (type)
+The function or means of participation (active) or involvement (passive) of an actor in an event.
 
 ## Actors (type)
 Actors can play roles in events.
