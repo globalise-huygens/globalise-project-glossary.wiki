@@ -32,8 +32,7 @@ A (usually written) record. Examples of document types are e.g. correspondence, 
 For internal document elements, see: [TBD]
 
 ## Events (type)
-
-## Measures (type)
+See the [Event Ontology Wiki](https://github.com/globalise-huygens/nlp-event-detection/wiki)
 
 ## Places (type)
 Places refer to physical locations or areas that can be inhabited, visited, or used for various purposes. They can range from small-scale spaces to vast territories and can be categorized based on their geography, function, or other shared characteristics.
@@ -46,14 +45,21 @@ Places categorized by function are classified based on the purpose they serve or
 
 ## Relations (type)
 
+
 ## Religions (type)
 
 
 ## Statuses (type)
 
+
 ## Temporal units (type)
+Standardized terms for referring to intervals or divisions of time. Also includes non-Gregorian (Western) elements.
+
+## Units of measurement (type)
+Standardized terms for referring to quantities and sizes.
 
 ## Occupations (type)
+The profession or work of a person or groups of persons.
 
 ## Other concepts
 
