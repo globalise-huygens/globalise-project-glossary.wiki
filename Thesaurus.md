@@ -25,7 +25,7 @@ Two or more actors, acting or being referred to together.
 Vessels.
 
 ## Commodities (type)
-
+Commodities are raw materials or products that are traded or shipped and generally have economic value. 
 
 ## Documents (type)
 A (usually written) record. Examples of document types are e.g. correspondence, financial records, inventories, contracts, legal agreements, ship logs, maps, charts, and reports. Each document has a somewhat clearly marked begin and end and is often written in a somewhat standardized manner.
