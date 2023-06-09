@@ -14,11 +14,9 @@ The thesaurus is organised in the Simple Knowledge Organization System (SKOS) an
 
 ### Groups (type)
 
-#### Polities (type)
+### Polities (type)
 
-### Objects (type)
-
-#### Ships (type)
+### Ships (type)
 
 ## Commodities (type)
 
